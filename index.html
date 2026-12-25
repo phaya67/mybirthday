@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101010">
+
+    <title>PHAYA | A Special Day</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background decoration -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Music -->
+    <audio id="birthdayMusic" loop>
+        <source src="music/birthday_song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicButton">
+        ♫ Music: OFF
+    </button>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <p class="small-title">Enjoy Your Special Day</p>
+
+        <div class="gold-line"></div>
+
+        <h1>Happy Birthday</h1>
+
+        <h2>Phaya</h2>
+
+        <p class="hero-message">
+            Wishing you a day filled with love, laughter,
+            and unforgettable memories.
+        </p>
+
+        <p class="date">DECEMBER 29</p>
+
+        <button class="gold-button" id="startButton">
+            DISCOVER YOUR SURPRISE
+        </button>
+
+        <p class="scroll-text">SCROLL TO EXPLORE ↓</p>
+
+    </section>
+
+
+    <!-- GIFT SECTION -->
+    <section class="gift-section" id="gift">
+
+        <p class="small-title">SOMETHING SPECIAL FOR YOU</p>
+
+        <h2>A Little Surprise</h2>
+
+        <p class="section-description">
+            There is something waiting for you.
+            Click the gift to discover it.
+        </p>
+
+        <button class="gift-box" id="giftBox"
+                aria-label="Open your birthday gift">
+            🎁
+        </button>
+
+        <p class="gift-hint" id="giftHint">
+            CLICK TO OPEN YOUR GIFT
+        </p>
+
+        <div class="gift-message hidden" id="giftMessage">
+            <h3>A Gift From The Heart</h3>
+
+            <p>
+                This little website was created
+                to make your day a little more special.
+                You deserve beautiful moments,
+                today and always.
+            </p>
+
+            <button class="gold-button" id="letterButton">
+                READ YOUR LETTER
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- LETTER SECTION -->
+    <section class="letter-section" id="letter">
+
+        <p class="small-title">WORDS FROM THE HEART</p>
+
+        <h2>A Letter For You</h2>
+
+        <div class="letter-card">
+
+            <p class="letter-greeting">Dear Phaya,</p>
+
+            <p>
+                Happy Birthday to someone truly special.
+            </p>
+
+            <p>
+                I hope this new chapter of your life
+                brings you happiness, peace,
+                courage and countless beautiful memories.
+            </p>
+
+            <p>
+                May you always find reasons to smile,
+                strength during difficult days,
+                and people who appreciate the wonderful
+                person you are.
+            </p>
+
+            <p>
+                Never stop believing in yourself.
+                You deserve all the beautiful things
+                life has to offer.
+            </p>
+
+            <p>
+                I hope this little surprise reminds you
+                that you are appreciated
+                more than words can express.
+            </p>
+
+            <p class="letter-ending">
+                With warm wishes ♡
+            </p>
+
+            <p class="signature">PHAYA</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMORIES SECTION -->
+    <!--<section class="memories-section" id="memories">
+
+        <p class="small-title">BEAUTIFUL MOMENTS</p>
+
+        <h2>Memories</h2>
+
+        <p class="section-description">
+            A collection of moments worth remembering.
+        </p>
+
+        <div class="gallery">
+
+            <div class="photo-card">
+                <img src="me&mom.jpg"
+                     alt="Memory one"
+                     onerror="this.style.display='none'">
+                <span>Me with Mom</span>
+            </div>
+
+            <div class="photo-card">
+                <img src="photo_2026-12-25_21-09-45 (2).jpg"
+                     alt="Memory two"
+                     onerror="this.style.display='none'">
+                <span>Beautiful Moment II</span>
+            </div>
+
+            <div class="photo-card">
+                <img src="photo_2026-12-25_21-09-45.jpg"
+                     alt="Memory three"
+                     onerror="this.style.display='none'">
+                <span>Beautiful Moment III</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL SECTION -->
+    <section class="final-section">
+
+        <div class="gold-line"></div>
+
+        <h2>Make A Wish</h2>
+
+        <p>
+            May your dreams become beautiful memories
+            and your future be brighter than ever.
+        </p>
+
+       
+        
+
+
+<div class="blueberry-scene">
+
+    <div class="blueberry-cake">
+
+        <!-- Candles -->
+        <div class="blue-candles">
+            <div class="blue-candle"><span></span></div>
+            <div class="blue-candle"><span></span></div>
+            <div class="blue-candle"><span></span></div>
+        </div>
+
+        <!-- Blueberries -->
+        <div class="blueberry b1"></div>
+        <div class="blueberry b2"></div>
+        <div class="blueberry b3"></div>
+        <div class="blueberry b4"></div>
+        <div class="blueberry b5"></div>
+
+        <!-- Cream top -->
+        <div class="blueberry-top"></div>
+
+        <!-- Cake body -->
+        <div class="blueberry-body">
+            <div class="vanilla-layer"></div>
+            <div class="purple-icing"></div>
+        </div>
+
+        <!-- Cake base -->
+        <div class="blueberry-base"></div>
+
+    </div>
+
+    <div class="blueberry-shadow"></div>
+
+</div>
+
+
+
+        <h3>Happy Birthday, Phaya!</h3>
+
+        <p class="footer">MADE WITH LOVE ♡</p>
+
+        <button class="back-button" id="backButton">
+            BACK TO TOP ↑
+        </button>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
